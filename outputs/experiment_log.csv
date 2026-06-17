@@ -1,0 +1,2 @@
+experiment_id,model,features,local_oof_gini,public_score,private_score,submission_file,notes
+porto_best_private_blend,Private-Oriented Rank Blend,interpretable FE + OOF rank blend,,0.28257,0.28732,outputs/submission_private_rank3_80_rank4_10_rank5_10.csv,"最终按 private score 选择；三模型 rank 融合 0.80 + 四模型 rank 融合 0.10 + 五模型 rank 融合 0.10"

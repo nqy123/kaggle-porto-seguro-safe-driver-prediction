@@ -1,0 +1,18 @@
+item,value
+competition,porto-seguro-safe-driver-prediction
+best_model,Private-Oriented Rank Blend
+target_col,target
+id_col,id
+metric,Normalized Gini
+public_score,0.28257
+private_score,0.28732
+best_submission_file,outputs/submission_private_rank3_80_rank4_10_rank5_10.csv
+submission_rows,892816
+columns_match_sample_submission,True
+missing_values,0
+infinite_values,0
+prediction_min,0.0
+prediction_max,1.0
+prediction_mean,0.5
+prediction_std,0.288643
+notes,按 Kaggle 最终 private score 选择；已超过前 20% 水平

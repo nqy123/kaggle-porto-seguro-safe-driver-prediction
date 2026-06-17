@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+
+# Kaggle credentials
+kaggle.json
+access_token
+
+# Raw Kaggle data
+porto-seguro-safe-driver-prediction/train.csv
+porto-seguro-safe-driver-prediction/test.csv
+porto-seguro-safe-driver-prediction/sample_submission.csv
+
+# Large intermediate predictions
+outputs/oof_*.csv
+outputs/pred_*.csv
+
+# Keep final result files
+!outputs/submission_private_rank3_80_rank4_10_rank5_10.csv
+!outputs/experiment_log.csv
+!outputs/best_result_summary.csv
